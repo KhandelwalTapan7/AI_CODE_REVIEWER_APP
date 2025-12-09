@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: ai-code-reviewer
+    env: python
+    region: oregon
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "streamlit run frontend/app.py --server.port $PORT --server.enableCORS false --server.enableXsrfProtection false"
